@@ -48,4 +48,4 @@ def health_check():
     return {"status": "healthy"}
 
 if __name__ == "__main__":
-    uvicorn.run("main:app", host="172.18.100.89", port=8166, reload=True)
+    uvicorn.run("main:app", host="0.0.0.0", port=8166, reload=True)

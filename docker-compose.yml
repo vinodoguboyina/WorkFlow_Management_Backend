@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  backend:
+    build: .
+    container_name: stagetrack-backend
+    ports:
+      - "8166:8166"
+    environment:
+      DB_HOST: "database-1.cfwai48oi5ok.ap-south-1.rds.amazonaws.com"
+      DB_PORT: "5432"
+      DB_USER: "postgres"
+      DB_PASSWORD: "postgres"
+      DB_NAME: "Workflow_Management"
+    restart: always
